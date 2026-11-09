@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 240 260" xmlns="http://www.w3.org/2000/svg" width="480" height="520">
+    <ellipse cx="120" cy="252" rx="78" ry="8" fill="#000" opacity=".12"/>
+    <path d="M158 232 C 196 236 222 224 226 204 C 229 190 222 182 214 184" fill="none" stroke="#3b322b" stroke-width="22" stroke-linecap="round"/>
+    <path d="M158 232 C 196 236 222 224 226 204 C 229 190 222 182 214 184" fill="none" stroke="#8c8174" stroke-width="16" stroke-linecap="round"/>
+    <path d="M158 232 C 196 236 222 224 226 204 C 229 190 222 182 214 184" fill="none" stroke="#4f453c" stroke-width="16" stroke-linecap="butt"
+          stroke-dasharray="7 13" stroke-dashoffset="-10" opacity=".85"/>
+    <g class="cat-body">
+    <path d="M74 244 C 62 200 78 150 120 148 C 162 150 178 200 166 244 Q 120 254 74 244 Z"
+          fill="#8c8174" stroke="#3b322b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- смужки з боків -->
+    <path d="M78 196 q12 -6 20 2 M76 214 q12 -5 20 3 M82 178 q9 -5 16 1" fill="none"
+          stroke="#4f453c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M162 196 q-12 -6 -20 2 M164 214 q-12 -5 -20 3 M158 178 q-9 -5 -16 1" fill="none"
+          stroke="#4f453c" stroke-width="4" stroke-linecap="round"/>
+    <!-- біла грудка -->
+    <path d="M90 158 Q 120 176 150 158 C 150 196 140 224 120 240 C 100 224 90 196 90 158 Z"
+          fill="#fbf8f3"/>
+    <!-- передні лапки -->
+    <path d="M96 200 L 96 236" stroke="#e9e3da" stroke-width="3" stroke-linecap="round"/>
+    <path d="M144 200 L 144 236" stroke="#e9e3da" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="102" cy="243" rx="17" ry="10" fill="#fbf8f3" stroke="#3b322b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="138" cy="243" rx="17" ry="10" fill="#fbf8f3" stroke="#3b322b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M97 241 v5 M103 241 v6 M109 241 v5 M133 241 v5 M139 241 v6 M145 241 v5"
+          stroke="#e9e3da" stroke-width="2" stroke-linecap="round"/>
+    <!-- рожеві подушечки -->
+    <g fill="#f3a2aa">
+      <ellipse cx="102" cy="247.5" rx="5" ry="2.4"/>
+      <ellipse cx="138" cy="247.5" rx="5" ry="2.4"/>
+    </g></g>
+    <g class="cat-head">
+    <path d="M70 84 L 64 30 L 108 56 Z" fill="#8c8174" stroke="#3b322b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M76 76 L 72 42 L 100 59 Z" fill="#eba9a7"/>
+    <path d="M170 84 L 176 30 L 132 56 Z" fill="#8c8174" stroke="#3b322b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M164 76 L 168 42 L 140 59 Z" fill="#eba9a7"/>
+    <path d="M58 106 C 56 70 84 48 120 48 C 156 48 184 70 182 106 C 182 136 156 154 120 154 C 84 154 58 136 58 106 Z"
+          fill="#8c8174" stroke="#3b322b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- "М" на лобі та смужки -->
+    <path d="M102 62 L 109 77 L 120 66 L 131 77 L 138 62" fill="none" stroke="#4f453c"
+          stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M120 52 V 62 M111 53 l2 7 M129 53 l-2 7" stroke="#4f453c" stroke-width="4" stroke-linecap="round"/>
+    <!-- щічки -->
+    <path d="M60 100 q11 -1 18 4 M61 112 q10 -1 16 2" fill="none" stroke="#4f453c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M180 100 q-11 -1 -18 4 M179 112 q-10 -1 -16 2" fill="none" stroke="#4f453c" stroke-width="4" stroke-linecap="round"/>
+    <!-- біла мордочка -->
+    <path d="M96 120 C 96 106 110 104 120 111 C 130 104 144 106 144 120 C 144 138 134 150 120 150 C 106 150 96 138 96 120 Z"
+          fill="#fbf8f3"/>
+    <ellipse cx="98" cy="100" rx="13" ry="14" fill="#b8b562" stroke="#3b322b" stroke-width="3"/>
+    <ellipse cx="98" cy="100" rx="10" ry="11" fill="none" stroke="#6e7a3a" stroke-width="2" opacity=".5"/>
+    <ellipse cx="98" cy="101" rx="7" ry="10" fill="#1d1916"/>
+    <circle cx="102" cy="95" r="3.6" fill="#fff"/>
+    <circle cx="94" cy="105" r="1.7" fill="#fff"/>
+    <ellipse cx="142" cy="100" rx="13" ry="14" fill="#b8b562" stroke="#3b322b" stroke-width="3"/>
+    <ellipse cx="142" cy="100" rx="10" ry="11" fill="none" stroke="#6e7a3a" stroke-width="2" opacity=".5"/>
+    <ellipse cx="142" cy="101" rx="7" ry="10" fill="#1d1916"/>
+    <circle cx="146" cy="95" r="3.6" fill="#fff"/>
+    <circle cx="138" cy="105" r="1.7" fill="#fff"/>
+    <path d="M113 115 L 127 115 L 120 123 Z" fill="#c27d76" stroke="#3b322b" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M120 124 q0 6 -7 7 M120 124 q0 6 7 7" fill="none" stroke="#3b322b" stroke-width="2.5" stroke-linecap="round"/>
+    <g stroke="#7b7168" stroke-width="1.6" stroke-linecap="round" opacity=".75">
+      <path d="M97 124 L 62 118 M97 129 L 64 134"/>
+      <path d="M143 124 L 178 118 M143 129 L 176 134"/>
+    </g></g>
+  </svg>
