@@ -1,0 +1,5 @@
+config.json
+templates/
+screenshots/
+bot_log.txt
+__pycache__/
