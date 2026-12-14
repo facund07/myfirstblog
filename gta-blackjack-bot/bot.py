@@ -197,6 +197,9 @@ class Bot:
             self.tracker.observe_deal_total(self.player.read(frame))
         if (now - self.last_known_screen > self.cfg["unknown_screen_after"]
                 and not self.unknown_reported):
+            if float(frame.mean()) < 4:
+                self.log("Бачу лише ЧОРНИЙ екран. У GTA постав «Вікно без рамки» "
+                         "(Налаштування → Графіка → Тип екрана).")
             self.log("Давно не бачу ні ставки, ні свого ходу. Ти за столом? "
                      "Зберігаю скріншот, щоб розібратися.")
             self.save_screenshot("unknown", frame)

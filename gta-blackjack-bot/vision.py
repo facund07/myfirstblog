@@ -146,6 +146,10 @@ class OCR:
         self.exe = exe
         self._cache = {}
         self._flags = 0x08000000 if IS_WINDOWS else 0  # CREATE_NO_WINDOW
+        import tempfile
+        self._tmp = os.path.join(tempfile.gettempdir(), f"bjbot_ocr_{os.getpid()}.png")
+        # для маленьких картинок один потік значно швидший за багато
+        self._env = dict(os.environ, OMP_THREAD_LIMIT="1")
 
     def text(self, img, psm=7, whitelist=None):
         ok, png = cv2.imencode(".png", img)
@@ -153,13 +157,16 @@ class OCR:
         key = (hashlib.md5(data).hexdigest(), psm, whitelist)
         if key in self._cache:
             return self._cache[key]
-        cmd = [self.exe, "stdin", "stdout", "--psm", str(psm), "-l", "eng",
+        # картинку передаємо через тимчасовий файл — так працюють усі збірки Tesseract
+        with open(self._tmp, "wb") as f:
+            f.write(data)
+        cmd = [self.exe, self._tmp, "stdout", "--psm", str(psm), "-l", "eng",
                "-c", "load_system_dawg=0", "-c", "load_freq_dawg=0"]
         if whitelist:
             cmd += ["-c", f"tessedit_char_whitelist={whitelist}"]
         try:
-            out = subprocess.run(cmd, input=data, capture_output=True, timeout=10,
-                                 creationflags=self._flags)
+            out = subprocess.run(cmd, capture_output=True, timeout=10, creationflags=self._flags,
+                                 env=self._env)
             txt = out.stdout.decode("utf-8", "ignore").strip()
         except (subprocess.TimeoutExpired, OSError):
             txt = ""

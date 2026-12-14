@@ -156,6 +156,10 @@ def capture_on_f9(screen, message):
         if "F9" in hk.poll():
             frame = screen.grab()
             keys.beep()
+            if float(frame.mean()) < 4:
+                print("  [!!] Знімок вийшов ЧОРНИМ — бот не бачить гру. У GTA постав")
+                print("       «Вікно без рамки» (Налаштування → Графіка → Тип екрана) і натисни F9 ще раз.")
+                continue
             print("  [OK] Знімок зроблено")
             return frame
         time.sleep(0.03)
